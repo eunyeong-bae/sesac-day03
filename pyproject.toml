@@ -1,0 +1,12 @@
+[project]
+name = "sesac-day03"
+version = "0.1.0"
+description = "세삭 3일차 실습과 Solar Mini 4 면접 연습 챗봇"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.65.0",
+]
+
+[tool.uv]
+package = false
